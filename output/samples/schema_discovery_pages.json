@@ -1,0 +1,1321 @@
+{
+  "source_index": "output/page_index.json",
+  "target": 80,
+  "sampled_pages": 80,
+  "pages": [
+    {
+      "page": 1,
+      "path": "output/pages/page_001.txt",
+      "chars": 128,
+      "text_quality": "poor",
+      "page_type": "cover_or_publication",
+      "date_count": 1,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Place": 1,
+        "Date": 1
+      },
+      "property_signal_count": 2,
+      "discovery_score": 29.32
+    },
+    {
+      "page": 3,
+      "path": "output/pages/page_003.txt",
+      "chars": 121,
+      "text_quality": "poor",
+        "page_type": "cover_or_publication",
+        "date_count": 1,
+        "class_signal_counts": {
+          "Person": 1,
+          "Organization": 1,
+          "Place": 1,
+          "Date": 1
+        },
+        "property_signal_count": 1,
+        "discovery_score": 24.302
+    },
+    {
+      "page": 5,
+      "path": "output/pages/page_005.txt",
+      "chars": 641,
+      "text_quality": "ok",
+      "page_type": "notice",
+      "date_count": 3,
+      "class_signal_counts": {
+        "Place": 1,
+        "Campaign": 1,
+        "Operation": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 1,
+      "discovery_score": 35.602
+    },
+    {
+      "page": 6,
+      "path": "output/pages/page_006.txt",
+      "chars": 14,
+      "text_quality": "poor",
+      "page_type": "bad_or_empty_extraction",
+      "date_count": 0,
+      "class_signal_counts": {},
+      "property_signal_count": 0,
+      "discovery_score": 0.035
+    },
+    {
+      "page": 7,
+      "path": "output/pages/page_007.txt",
+      "chars": 1036,
+      "text_quality": "ok",
+      "page_type": "foreword",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Place": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 2,
+      "discovery_score": 28.59
+    },
+    {
+      "page": 8,
+      "path": "output/pages/page_008.txt",
+      "chars": 975,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 1,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Place": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 3,
+      "discovery_score": 40.438
+    },
+    {
+      "page": 9,
+      "path": "output/pages/page_009.txt",
+      "chars": 1515,
+      "text_quality": "ok",
+      "page_type": "notice",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Place": 1,
+        "Region": 1,
+        "MilitaryPosition": 1,
+        "Operation": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 5,
+      "discovery_score": 48.788
+    },
+    {
+      "page": 11,
+      "path": "output/pages/page_011.txt",
+      "chars": 946,
+      "text_quality": "ok",
+      "page_type": "letter_or_message",
+      "date_count": 1,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 3,
+      "discovery_score": 44.365
+    },
+    {
+      "page": 13,
+      "path": "output/pages/page_013.txt",
+      "chars": 22,
+      "text_quality": "poor",
+      "page_type": "bad_or_empty_extraction",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Person": 1
+      },
+      "property_signal_count": 1,
+      "discovery_score": 9.055
+    },
+    {
+      "page": 15,
+      "path": "output/pages/page_015.txt",
+      "chars": 1063,
+      "text_quality": "ok",
+      "page_type": "letter_or_message",
+      "date_count": 1,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "LetterOrMessage": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 8,
+      "discovery_score": 73.657
+    },
+    {
+      "page": 17,
+      "path": "output/pages/page_017.txt",
+      "chars": 14,
+      "text_quality": "poor",
+      "page_type": "bad_or_empty_extraction",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Place": 1
+      },
+      "property_signal_count": 0,
+      "discovery_score": 4.035
+    },
+    {
+      "page": 20,
+      "path": "output/pages/page_020.txt",
+      "chars": 1466,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 3,
+      "class_signal_counts": {
+        "Person": 1,
+        "Place": 1,
+        "Campaign": 1,
+        "Operation": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 7,
+      "discovery_score": 71.665
+    },
+    {
+      "page": 21,
+      "path": "output/pages/page_021.txt",
+      "chars": 1610,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 2,
+      "class_signal_counts": {
+        "Place": 1,
+        "Region": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 3,
+      "discovery_score": 41.025
+    },
+    {
+      "page": 23,
+      "path": "output/pages/page_023.txt",
+      "chars": 1557,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 2,
+      "class_signal_counts": {
+        "Organization": 1,
+        "Place": 1,
+        "Region": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 3,
+      "discovery_score": 48.892
+    },
+    {
+      "page": 25,
+      "path": "output/pages/page_025.txt",
+      "chars": 1495,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 8,
+      "class_signal_counts": {
+        "Region": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 1,
+      "discovery_score": 48.737
+    },
+    {
+      "page": 28,
+      "path": "output/pages/page_028.txt",
+      "chars": 1222,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 4,
+      "class_signal_counts": {
+        "Organization": 1,
+        "Place": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 1,
+      "discovery_score": 36.055
+    },
+    {
+      "page": 30,
+      "path": "output/pages/page_030.txt",
+      "chars": 1650,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 2,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 2,
+      "discovery_score": 36.125
+    },
+    {
+      "page": 32,
+      "path": "output/pages/page_032.txt",
+      "chars": 1325,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 2,
+      "class_signal_counts": {
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 5,
+      "discovery_score": 50.312
+    },
+    {
+      "page": 38,
+      "path": "output/pages/page_038.txt",
+      "chars": 1661,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Organization": 1,
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 4,
+      "discovery_score": 40.153
+    },
+    {
+      "page": 39,
+      "path": "output/pages/page_039.txt",
+      "chars": 1643,
+      "text_quality": "ok",
+      "page_type": "letter_or_message",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Place": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 3,
+      "discovery_score": 35.108
+    },
+    {
+      "page": 45,
+      "path": "output/pages/page_045.txt",
+      "chars": 1652,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 5,
+      "class_signal_counts": {
+        "Organization": 1,
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 1,
+      "discovery_score": 44.13
+    },
+    {
+      "page": 51,
+      "path": "output/pages/page_051.txt",
+      "chars": 885,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 3,
+      "class_signal_counts": {
+        "Place": 1,
+        "Region": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Campaign": 1,
+        "Date": 1
+      },
+      "property_signal_count": 0,
+      "discovery_score": 31.212
+    },
+    {
+      "page": 54,
+      "path": "output/pages/page_054.txt",
+      "chars": 1643,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 1,
+      "class_signal_counts": {
+        "Person": 1,
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 2,
+      "discovery_score": 37.108
+    },
+    {
+      "page": 72,
+      "path": "output/pages/page_072.txt",
+      "chars": 1358,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 3,
+      "class_signal_counts": {
+        "Place": 1,
+        "Region": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 3,
+      "discovery_score": 47.395
+    },
+    {
+      "page": 73,
+      "path": "output/pages/page_073.txt",
+      "chars": 1465,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 2,
+      "class_signal_counts": {
+        "Place": 1,
+        "Region": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Campaign": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 1,
+      "discovery_score": 38.663
+    },
+    {
+      "page": 76,
+      "path": "output/pages/page_076.txt",
+      "chars": 1496,
+      "text_quality": "ok",
+      "page_type": "letter_or_message",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Organization": 1,
+        "Place": 1,
+        "Region": 1,
+        "MilitaryUnitOrGroup": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 2,
+      "discovery_score": 33.74
+    },
+    {
+      "page": 102,
+      "path": "output/pages/page_102.txt",
+      "chars": 1625,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Person": 1,
+        "MilitaryPosition": 1,
+        "MilitaryUnitOrGroup": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 3,
+      "discovery_score": 35.062
+    },
+    {
+      "page": 105,
+      "path": "output/pages/page_105.txt",
+      "chars": 1675,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Organization": 1,
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 3,
+      "discovery_score": 35.188
+    },
+    {
+      "page": 114,
+      "path": "output/pages/page_114.txt",
+      "chars": 1680,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Organization": 1,
+        "MilitaryUnitOrGroup": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 3,
+      "discovery_score": 31.2
+    },
+    {
+      "page": 118,
+      "path": "output/pages/page_118.txt",
+      "chars": 1640,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 6,
+      "class_signal_counts": {
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Date": 1
+      },
+      "property_signal_count": 3,
+      "discovery_score": 49.1
+    },
+    {
+      "page": 120,
+      "path": "output/pages/page_120.txt",
+      "chars": 1643,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 0,
+      "class_signal_counts": {
+        "MilitaryUnitOrGroup": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 4,
+      "discovery_score": 32.108
+    },
+    {
+      "page": 121,
+      "path": "output/pages/page_121.txt",
+      "chars": 1510,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 2,
+      "class_signal_counts": {
+        "Person": 1,
+        "Place": 1,
+        "MilitaryPosition": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Date": 1
+      },
+      "property_signal_count": 1,
+      "discovery_score": 34.775
+    },
+    {
+      "page": 125,
+      "path": "output/pages/page_125.txt",
+      "chars": 1550,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 3,
+      "class_signal_counts": {
+        "Place": 1,
+        "MilitaryPosition": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 4,
+      "discovery_score": 52.875
+    },
+    {
+      "page": 134,
+      "path": "output/pages/page_134.txt",
+      "chars": 1680,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 3,
+      "class_signal_counts": {
+        "Place": 1,
+        "MilitaryPosition": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Campaign": 1,
+        "Date": 1
+      },
+      "property_signal_count": 3,
+      "discovery_score": 48.2
+    },
+    {
+      "page": 150,
+      "path": "output/pages/page_150.txt",
+      "chars": 1004,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 2,
+      "class_signal_counts": {
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Campaign": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 1,
+      "discovery_score": 33.51
+    },
+    {
+      "page": 155,
+      "path": "output/pages/page_155.txt",
+      "chars": 957,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 5,
+      "class_signal_counts": {
+        "Person": 1,
+        "Place": 1,
+        "Campaign": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 1,
+      "discovery_score": 42.392
+    },
+    {
+      "page": 164,
+      "path": "output/pages/page_164.txt",
+      "chars": 1480,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 1,
+      "class_signal_counts": {
+        "Organization": 1,
+        "Place": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 8,
+      "discovery_score": 62.7
+    },
+    {
+      "page": 165,
+      "path": "output/pages/page_165.txt",
+      "chars": 1566,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 1,
+      "class_signal_counts": {
+        "Person": 1,
+        "Place": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 12,
+      "discovery_score": 82.915
+    },
+    {
+      "page": 166,
+      "path": "output/pages/page_166.txt",
+      "chars": 1435,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Person": 1,
+        "Place": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 10,
+      "discovery_score": 65.588
+    },
+    {
+      "page": 169,
+      "path": "output/pages/page_169.txt",
+      "chars": 1684,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Place": 1,
+        "Campaign": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 2,
+      "discovery_score": 34.21
+    },
+    {
+      "page": 171,
+      "path": "output/pages/page_171.txt",
+      "chars": 1638,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 2,
+      "class_signal_counts": {
+        "Person": 1,
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Campaign": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 1,
+      "discovery_score": 39.095
+    },
+    {
+      "page": 173,
+      "path": "output/pages/page_173.txt",
+      "chars": 1558,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Campaign": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 4,
+      "discovery_score": 39.895
+    },
+    {
+      "page": 174,
+      "path": "output/pages/page_174.txt",
+      "chars": 1576,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 3,
+      "class_signal_counts": {
+        "Place": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 2,
+      "discovery_score": 34.94
+    },
+    {
+      "page": 175,
+      "path": "output/pages/page_175.txt",
+      "chars": 1433,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 2,
+      "class_signal_counts": {
+        "Place": 1,
+        "Campaign": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 6,
+      "discovery_score": 55.583
+    },
+    {
+      "page": 182,
+      "path": "output/pages/page_182.txt",
+      "chars": 1574,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 1,
+      "class_signal_counts": {
+        "Place": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 4,
+      "discovery_score": 38.935
+    },
+    {
+      "page": 185,
+      "path": "output/pages/page_185.txt",
+      "chars": 1591,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 2,
+      "class_signal_counts": {
+        "Place": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 3,
+      "discovery_score": 36.977
+    },
+    {
+      "page": 186,
+      "path": "output/pages/page_186.txt",
+      "chars": 1596,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Place": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 4,
+      "discovery_score": 31.99
+    },
+    {
+      "page": 194,
+      "path": "output/pages/page_194.txt",
+      "chars": 1147,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 1,
+      "class_signal_counts": {
+        "Place": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 3,
+      "discovery_score": 32.867
+    },
+    {
+      "page": 195,
+      "path": "output/pages/page_195.txt",
+      "chars": 162,
+      "text_quality": "poor",
+      "page_type": "appendix",
+      "date_count": 2,
+      "class_signal_counts": {
+        "Place": 1,
+        "Campaign": 1,
+        "Date": 1
+      },
+      "property_signal_count": 0,
+      "discovery_score": 18.405
+    },
+    {
+      "page": 198,
+      "path": "output/pages/page_198.txt",
+      "chars": 474,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 1,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Place": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 3,
+      "discovery_score": 39.185
+    },
+    {
+      "page": 200,
+      "path": "output/pages/page_200.txt",
+      "chars": 428,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 2,
+      "class_signal_counts": {
+        "Person": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 3,
+      "discovery_score": 34.07
+    },
+    {
+      "page": 201,
+      "path": "output/pages/page_201.txt",
+      "chars": 800,
+      "text_quality": "ok",
+      "page_type": "letter_or_message",
+      "date_count": 2,
+      "class_signal_counts": {
+        "Organization": 1,
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "LetterOrMessage": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 2,
+      "discovery_score": 42.0
+    },
+    {
+      "page": 203,
+      "path": "output/pages/page_203.txt",
+      "chars": 1615,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 1,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 2,
+      "discovery_score": 41.038
+    },
+    {
+      "page": 205,
+      "path": "output/pages/page_205.txt",
+      "chars": 440,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 1,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Place": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 6,
+      "discovery_score": 54.1
+    },
+    {
+      "page": 213,
+      "path": "output/pages/page_213.txt",
+      "chars": 995,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 5,
+      "discovery_score": 47.487
+    },
+    {
+      "page": 215,
+      "path": "output/pages/page_215.txt",
+      "chars": 697,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 1,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Place": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 2,
+      "discovery_score": 34.742
+    },
+    {
+      "page": 225,
+      "path": "output/pages/page_225.txt",
+      "chars": 1473,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 7,
+      "discovery_score": 58.682
+    },
+    {
+      "page": 226,
+      "path": "output/pages/page_226.txt",
+      "chars": 843,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 1,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 2,
+      "discovery_score": 39.108
+    },
+    {
+      "page": 227,
+      "path": "output/pages/page_227.txt",
+      "chars": 886,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Campaign": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 1,
+      "discovery_score": 31.215
+    },
+    {
+      "page": 231,
+      "path": "output/pages/page_231.txt",
+      "chars": 424,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 1,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Place": 1,
+        "Operation": 1,
+        "Date": 1
+      },
+      "property_signal_count": 3,
+      "discovery_score": 39.06
+    },
+    {
+      "page": 242,
+      "path": "output/pages/page_242.txt",
+      "chars": 970,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 1,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Date": 1
+      },
+      "property_signal_count": 2,
+      "discovery_score": 35.425
+    },
+    {
+      "page": 247,
+      "path": "output/pages/page_247.txt",
+      "chars": 784,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 1,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 4,
+      "discovery_score": 48.96
+    },
+    {
+      "page": 250,
+      "path": "output/pages/page_250.txt",
+      "chars": 858,
+      "text_quality": "ok",
+      "page_type": "letter_or_message",
+      "date_count": 1,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 3,
+      "discovery_score": 44.145
+    },
+    {
+      "page": 251,
+      "path": "output/pages/page_251.txt",
+      "chars": 903,
+      "text_quality": "ok",
+      "page_type": "letter_or_message",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 2,
+      "discovery_score": 32.258
+    },
+    {
+      "page": 252,
+      "path": "output/pages/page_252.txt",
+      "chars": 1332,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Organization": 1,
+        "Place": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 6,
+      "discovery_score": 45.33
+    },
+    {
+      "page": 254,
+      "path": "output/pages/page_254.txt",
+      "chars": 874,
+      "text_quality": "ok",
+      "page_type": "letter_or_message",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Campaign": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 1,
+      "discovery_score": 31.185
+    },
+    {
+      "page": 257,
+      "path": "output/pages/page_257.txt",
+      "chars": 1453,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 1,
+      "class_signal_counts": {
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 2,
+      "discovery_score": 32.633
+    },
+    {
+      "page": 260,
+      "path": "output/pages/page_260.txt",
+      "chars": 1333,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Campaign": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 1,
+      "discovery_score": 32.333
+    },
+    {
+      "page": 261,
+      "path": "output/pages/page_261.txt",
+      "chars": 324,
+      "text_quality": "ok",
+      "page_type": "cover_or_publication",
+      "date_count": 1,
+      "class_signal_counts": {
+        "Organization": 1,
+        "Place": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 2,
+      "discovery_score": 29.81
+    },
+    {
+      "page": 262,
+      "path": "output/pages/page_262.txt",
+      "chars": 804,
+      "text_quality": "ok",
+      "page_type": "letter_or_message",
+      "date_count": 1,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "LetterOrMessage": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 2,
+      "discovery_score": 43.01
+    },
+    {
+      "page": 263,
+      "path": "output/pages/page_263.txt",
+      "chars": 1516,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Campaign": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 4,
+      "discovery_score": 47.79
+    },
+    {
+      "page": 264,
+      "path": "output/pages/page_264.txt",
+      "chars": 1407,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Organization": 1,
+        "Place": 1,
+        "Region": 1,
+        "MilitaryUnitOrGroup": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 3,
+      "discovery_score": 38.517
+    },
+    {
+      "page": 265,
+      "path": "output/pages/page_265.txt",
+      "chars": 1429,
+      "text_quality": "ok",
+      "page_type": "letter_or_message",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Campaign": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 6,
+      "discovery_score": 57.572
+    },
+    {
+      "page": 267,
+      "path": "output/pages/page_267.txt",
+      "chars": 797,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 1,
+      "class_signal_counts": {
+        "Place": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 5,
+      "discovery_score": 41.992
+    },
+    {
+      "page": 268,
+      "path": "output/pages/page_268.txt",
+      "chars": 1466,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Person": 1,
+        "Organization": 1,
+        "Place": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Campaign": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 6,
+      "discovery_score": 57.665
+    },
+    {
+      "page": 269,
+      "path": "output/pages/page_269.txt",
+      "chars": 1497,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 2,
+      "class_signal_counts": {
+        "Place": 1,
+        "Campaign": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 2,
+      "discovery_score": 35.742
+    },
+    {
+      "page": 270,
+      "path": "output/pages/page_270.txt",
+      "chars": 1423,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 8,
+      "class_signal_counts": {
+        "Place": 1,
+        "Campaign": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 0,
+      "discovery_score": 43.557
+    },
+    {
+      "page": 271,
+      "path": "output/pages/page_271.txt",
+      "chars": 1394,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Place": 1,
+        "Region": 1,
+        "MilitaryUnitOrGroup": 1,
+        "Campaign": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 9,
+      "discovery_score": 68.485
+    },
+    {
+      "page": 272,
+      "path": "output/pages/page_272.txt",
+      "chars": 1613,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 1,
+      "class_signal_counts": {
+        "Organization": 1,
+        "Place": 1,
+        "Date": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 7,
+      "discovery_score": 58.032
+    },
+    {
+      "page": 274,
+      "path": "output/pages/page_274.txt",
+      "chars": 717,
+      "text_quality": "ok",
+      "page_type": "chapter_text",
+      "date_count": 0,
+      "class_signal_counts": {
+        "Place": 1,
+        "ConceptOrObjective": 1
+      },
+      "property_signal_count": 5,
+      "discovery_score": 34.792
+    }
+  ]
+}

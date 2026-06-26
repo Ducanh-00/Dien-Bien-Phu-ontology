@@ -1,0 +1,1002 @@
+{
+  "name": "dien_bien_phu_ontology_schema",
+  "version": "1.0.0-draft",
+  "status": "machine_draft_needs_human_approval",
+  "scope": "Schema draft generated from representative pages, not manual page reading.",
+  "provenance_required_for_triples": [
+    "subject",
+    "predicate",
+    "object",
+    "page",
+    "evidence",
+    "extraction_method",
+    "confidence"
+  ],
+  "classes": [
+    {
+      "id": "Document",
+      "description": "The source book or PDF being modeled.",
+      "recommendation": "keep",
+      "seen_pages": [],
+      "examples": []
+    },
+    {
+      "id": "Page",
+      "description": "A physical PDF page with extracted text and evidence spans.",
+      "recommendation": "keep",
+      "seen_pages": [],
+      "examples": []
+    },
+    {
+      "id": "Section",
+      "description": "A titled textual section such as NOTICE, foreword, chapter, letter, or appendix.",
+      "recommendation": "keep",
+      "seen_pages": [],
+      "examples": []
+    },
+    {
+      "id": "Person",
+      "description": "A named individual.",
+      "recommendation": "keep",
+      "seen_pages": [
+        1,
+        3,
+        7,
+        8,
+        11,
+        13,
+        15,
+        20,
+        30,
+        39,
+        54,
+        102,
+        121,
+        155,
+        165,
+        166,
+        169,
+        171,
+        198,
+        200,
+        203,
+        205,
+        213,
+        215,
+        225,
+        226,
+        227,
+        231,
+        242,
+        247,
+        250,
+        251,
+        254,
+        260,
+        262,
+        263,
+        265,
+        268
+      ],
+      "examples": [
+        {
+          "page": 1,
+          "value": "VO NGUYEN GIAP",
+          "evidence": "General VO NGUYEN GIAP DIEN BIEN PHU Third Edifion (revised and enlarged) FOREIGN LANGU"
+        },
+        {
+          "page": 3,
+          "value": "VO NGUYEN GIAP",
+          "evidence": "GENERAL VO NGUYEN GIAP DIEN BIEN PHU (Revised and Enlarged Edition) FOREIGN LANGUAGES PUB"
+        },
+        {
+          "page": 7,
+          "value": "Vo Nguyen Giap",
+          "evidence": "he account of events made by the leading actor of the drama. General Vo Nguyen Giap, Commander-in-Chief of the Vietnam People's Army, especially when t"
+        }
+      ]
+    },
+    {
+      "id": "Organization",
+      "description": "A government, army, command, publisher, committee, or institution.",
+      "recommendation": "keep",
+      "seen_pages": [
+        1,
+        3,
+        7,
+        8,
+        11,
+        15,
+        23,
+        28,
+        30,
+        38,
+        39,
+        45,
+        76,
+        105,
+        114,
+        164,
+        169,
+        198,
+        201,
+        203,
+        205,
+        213,
+        215,
+        225,
+        226,
+        227,
+        231,
+        242,
+        247,
+        250,
+        251,
+        252,
+        254,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        268,
+        272
+      ],
+      "examples": [
+        {
+          "page": 1,
+          "value": "FOREIGN LANGUAGES PUBLISHING HOUSE",
+          "evidence": "O NGUYEN GIAP DIEN BIEN PHU Third Edifion (revised and enlarged) FOREIGN LANGUAGES PUBLISHING HOUSE HANOI ~ 1964"
+        },
+        {
+          "page": 3,
+          "value": "FOREIGN LANGUAGES PUBLISHING HOUSE",
+          "evidence": "NERAL VO NGUYEN GIAP DIEN BIEN PHU (Revised and Enlarged Edition) FOREIGN LANGUAGES PUBLISHING HOUSE HANOI — 1964"
+        },
+        {
+          "page": 7,
+          "value": "People's Army",
+          "evidence": "ate discussions still going on about it. How is it that the Vietnam People's Army born of an essentially peasant people at the outset equipped with pr"
+        }
+      ]
+    },
+    {
+      "id": "Place",
+      "description": "A geographic place.",
+      "recommendation": "keep",
+      "seen_pages": [
+        1,
+        3,
+        5,
+        7,
+        8,
+        9,
+        11,
+        15,
+        17,
+        20,
+        21,
+        23,
+        28,
+        32,
+        38,
+        39,
+        45,
+        51,
+        54,
+        72,
+        73,
+        76,
+        105,
+        118,
+        121,
+        125,
+        134,
+        150,
+        155,
+        164,
+        165,
+        166,
+        169,
+        171,
+        173,
+        174,
+        175,
+        182,
+        185,
+        186,
+        194,
+        195,
+        198,
+        201,
+        203,
+        205,
+        213,
+        215,
+        225,
+        226,
+        227,
+        231,
+        242,
+        247,
+        250,
+        251,
+        252,
+        254,
+        257,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        274
+      ],
+      "examples": [
+        {
+          "page": 1,
+          "value": "HANOI",
+          "evidence": "d Edifion (revised and enlarged) FOREIGN LANGUAGES PUBLISHING HOUSE HANOI ~ 1964"
+        },
+        {
+          "page": 3,
+          "value": "DIEN BIEN PHU",
+          "evidence": "GENERAL VO NGUYEN GIAP DIEN BIEN PHU (Revised and Enlarged Edition) FOREIGN LANGUAGES PUBLISHING HOUSE"
+        },
+        {
+          "page": 5,
+          "value": "DIEN BIEN PHU",
+          "evidence": "CONTENT Foreword 7 Notice 9 President Ho Chi Mink's letters 11 DIEN BIEN PHU I. The military situation in Summer 1953 17 II. The enemy's new sch"
+        }
+      ]
+    },
+    {
+      "id": "Region",
+      "description": "A broader geographic area that can contain places.",
+      "recommendation": "keep",
+      "seen_pages": [
+        9,
+        21,
+        23,
+        25,
+        51,
+        72,
+        73,
+        76,
+        264,
+        271
+      ],
+      "examples": [
+        {
+          "page": 9,
+          "value": "Bac Bo",
+          "evidence": "operations : Vietnam's territory includes three parts : the North or Bac Bo (formerly Tonking), the Centre or Trung Bo (formerly Annam) and the"
+        },
+        {
+          "page": 21,
+          "value": "Bac Bo",
+          "evidence": "their plan of peacemeal aggression, occupying a number of regions in Bac Bo and Trung Bo. The chances of preserving peace became more and more"
+        },
+        {
+          "page": 23,
+          "value": "Bac Bo",
+          "evidence": "ituation. Revers' policy was to increase the number of troops on the Bac Bo front, expand the occupied areas in the delta and the midlands to st"
+        }
+      ]
+    },
+    {
+      "id": "MilitaryPosition",
+      "description": "A named military position, hill, strongpoint, sector, or airfield.",
+      "recommendation": "keep",
+      "seen_pages": [
+        9,
+        102,
+        121,
+        125,
+        134
+      ],
+      "examples": [
+        {
+          "page": 9,
+          "value": "Him Lam",
+          "evidence": "ven by the French High Com­ mand to the positions of Dien Bien Phu : Him Lam : Beatrice ; Doc Lap ; Gabrielle; Ban Keo : Anne Marie ; Hong Cum :"
+        },
+        {
+          "page": 102,
+          "value": "stronghold",
+          "evidence": "ly experiences in siege warfare and in destroying at a time only -a stronghold defended by two or three companies or a battalion ; now it was neces"
+        },
+        {
+          "page": 121,
+          "value": "Him Lam",
+          "evidence": "se: our troops took the northern and north-eastern outer posts, i.e. Him Lam and all the northern sub-sector. b) Second phase: it was the longes"
+        }
+      ]
+    },
+    {
+      "id": "MilitaryUnitOrGroup",
+      "description": "A military or support group, including officers, soldiers, dan cong, and youth.",
+      "recommendation": "keep",
+      "seen_pages": [
+        11,
+        15,
+        23,
+        25,
+        32,
+        38,
+        45,
+        51,
+        54,
+        72,
+        73,
+        76,
+        102,
+        105,
+        114,
+        118,
+        120,
+        121,
+        125,
+        134,
+        150,
+        171,
+        173,
+        201,
+        203,
+        213,
+        225,
+        226,
+        227,
+        242,
+        247,
+        250,
+        251,
+        254,
+        257,
+        260,
+        262,
+        263,
+        264,
+        265,
+        268,
+        271
+      ],
+      "examples": [
+        {
+          "page": 11,
+          "value": "officers",
+          "evidence": "INH'S LETTER TO THE FIGHTERS ON THE DIEN BIEN PHU BATTLEFRONT Dear officers and men on the Dien Bien Phu battlefront. This Autumn-Winter, you ar"
+        },
+        {
+          "page": 15,
+          "value": "OFFICERS",
+          "evidence": "PRESIDENT HO CHI MINH'S CONGRATULATORY LETTER TO OFFICERS, SOLDIERS, DAN CONG*, SHOCK YOUTH ON THE DIEN BIEN PHU BATTLEFRONT"
+        },
+        {
+          "page": 23,
+          "value": "troops",
+          "evidence": "saving the situation. Revers' policy was to increase the number of troops on the Bac Bo front, expand the occupied areas in the delta and the"
+        }
+      ]
+    },
+    {
+      "id": "Campaign",
+      "description": "A military campaign.",
+      "recommendation": "keep",
+      "seen_pages": [
+        5,
+        20,
+        51,
+        73,
+        134,
+        150,
+        155,
+        169,
+        171,
+        173,
+        175,
+        195,
+        227,
+        254,
+        260,
+        263,
+        265,
+        268,
+        269,
+        270,
+        271
+      ],
+      "examples": [
+        {
+          "page": 5,
+          "value": "Dien Bien Phu campaign",
+          "evidence": "campaign. Our major attacks on the co-ordinated fronts prior to the Dien Bien Phu campaign 49 IV. The historic Dien Bien Phu campaign. The situation of the en"
+        },
+        {
+          "page": 20,
+          "value": "Winter 1953 campaign",
+          "evidence": "ituation prior to Navarre's military plan, that is also prior to our Winter 1953 campaign — Spring 1954 campaign and to our preparations for the great Dien B"
+        },
+        {
+          "page": 51,
+          "value": "SPRING 1954 CAMPAIGN",
+          "evidence": "Ill OUR STRATEGIC DIRECTION OF THE WINTER 1953-SPRING 1954 CAMPAIGN OUR MAJOR ATTACKS ON THE CO ORDINATED FRONTS PRIOR TO THE DIEN BIEN"
+        }
+      ]
+    },
+    {
+      "id": "Operation",
+      "description": "A named military operation or plan.",
+      "recommendation": "keep",
+      "seen_pages": [
+        5,
+        9,
+        20,
+        231
+      ],
+      "examples": [
+        {
+          "page": 5,
+          "value": "military plan",
+          "evidence": "situation in Summer 1953 17 II. The enemy's new scheme: the Navarre military plan 34 III. Our strategic direction of the Winter 1953 — Spring 1954 ca"
+        },
+        {
+          "page": 9,
+          "value": "Operation Atlante",
+          "evidence": "ary viewpoint, the country was divided into nine zones. Zone V where Operation Atlante took place is situated in the south of Trung Bo. Herebelow are the"
+        },
+        {
+          "page": 20,
+          "value": "Navarre's military plan",
+          "evidence": "e enemy's situation and ours, and of the military situation prior to Navarre's military plan, that is also prior to our Winter 1953 campaign — Spring 1954 campa"
+        }
+      ]
+    },
+    {
+      "id": "Event",
+      "description": "A dated or historically meaningful action or occurrence.",
+      "recommendation": "review",
+      "seen_pages": [],
+      "examples": []
+    },
+    {
+      "id": "LetterOrMessage",
+      "description": "A letter, message, order of the day, or announcement.",
+      "recommendation": "keep",
+      "seen_pages": [
+        15,
+        201,
+        262
+      ],
+      "examples": [
+        {
+          "page": 15,
+          "value": "CONGRATULATORY LETTER",
+          "evidence": "PRESIDENT HO CHI MINH'S CONGRATULATORY LETTER TO OFFICERS, SOLDIERS, DAN CONG*, SHOCK YOUTH ON THE DIEN BIEN PHU"
+        },
+        {
+          "page": 201,
+          "value": "ORDER OF THE DAY",
+          "evidence": "ORDER OF THE DAY ON THE OCCASION OF THE SEVENTH ANNIVERSARY OF THE NATION-WIDE RESI"
+        },
+        {
+          "page": 262,
+          "value": "ORDER OF THE DAY",
+          "evidence": "ORDER OF THE DAY ON THE OCCASION OF THE DIEN BIEN PHU VICTORY (Read at the review o"
+        }
+      ]
+    },
+    {
+      "id": "Date",
+      "description": "A calendar date or time expression.",
+      "recommendation": "keep",
+      "seen_pages": [
+        1,
+        3,
+        5,
+        8,
+        11,
+        15,
+        20,
+        21,
+        23,
+        25,
+        28,
+        30,
+        32,
+        45,
+        51,
+        54,
+        72,
+        73,
+        118,
+        121,
+        125,
+        134,
+        150,
+        155,
+        164,
+        165,
+        171,
+        174,
+        175,
+        182,
+        185,
+        194,
+        195,
+        198,
+        200,
+        201,
+        203,
+        205,
+        215,
+        226,
+        231,
+        242,
+        247,
+        250,
+        257,
+        261,
+        262,
+        267,
+        269,
+        270,
+        272
+      ],
+      "examples": [
+        {
+          "page": 1,
+          "value": "1964",
+          "evidence": "n (revised and enlarged) FOREIGN LANGUAGES PUBLISHING HOUSE HANOI ~ 1964"
+        },
+        {
+          "page": 3,
+          "value": "1964",
+          "evidence": "ed and Enlarged Edition) FOREIGN LANGUAGES PUBLISHING HOUSE HANOI — 1964"
+        },
+        {
+          "page": 5,
+          "value": "1953",
+          "evidence": "Mink's letters 11 DIEN BIEN PHU I. The military situation in Summer 1953 17 II. The enemy's new scheme: the Navarre military plan 34 III. Ou"
+        }
+      ]
+    },
+    {
+      "id": "ConceptOrObjective",
+      "description": "A political, military, or strategic goal such as independence or peace.",
+      "recommendation": "keep",
+      "seen_pages": [
+        5,
+        7,
+        8,
+        9,
+        11,
+        15,
+        20,
+        21,
+        23,
+        25,
+        28,
+        30,
+        32,
+        38,
+        39,
+        45,
+        54,
+        72,
+        73,
+        76,
+        102,
+        105,
+        114,
+        120,
+        125,
+        150,
+        155,
+        164,
+        165,
+        166,
+        169,
+        171,
+        173,
+        174,
+        175,
+        182,
+        185,
+        186,
+        194,
+        198,
+        200,
+        201,
+        203,
+        205,
+        213,
+        215,
+        225,
+        226,
+        227,
+        247,
+        250,
+        251,
+        252,
+        254,
+        257,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        274
+      ],
+      "examples": [
+        {
+          "page": 5,
+          "value": "victory",
+          "evidence": "situation .98 VI. Paramount significance of the great Dien Bien Phu victory and the Winter-Spring victories 137 APPENDIX 175"
+        },
+        {
+          "page": 7,
+          "value": "victory",
+          "evidence": "FOREWORD Ten years have elapsed since the memorable Dien Bien Phu victory and the repercussions of this battle still make themselves felt, as"
+        },
+        {
+          "page": 8,
+          "value": "victory",
+          "evidence": "t on all the military and political factors which contributed to the victory. In two editions which were most successful, we introduced a series"
+        }
+      ]
+    },
+    {
+      "id": "SourceEvidence",
+      "description": "A page-linked evidence span supporting an entity, relation, or triple.",
+      "recommendation": "keep",
+      "seen_pages": [],
+      "examples": []
+    }
+  ],
+  "properties": [
+    {
+      "id": "documentHasPage",
+      "domain": "Document",
+      "range": "Page",
+      "recommendation": "keep",
+      "seen_pages": [],
+      "examples": []
+    },
+    {
+      "id": "pageBelongsToSection",
+      "domain": "Page",
+      "range": "Section",
+      "recommendation": "keep",
+      "seen_pages": [],
+      "examples": []
+    },
+    {
+      "id": "sectionHasTitle",
+      "domain": "Section",
+      "range": "literal",
+      "recommendation": "review",
+      "seen_pages": [],
+      "examples": []
+    },
+    {
+      "id": "authoredBy",
+      "domain": "Document|Section|LetterOrMessage",
+      "range": "Person|Organization",
+      "recommendation": "keep",
+      "seen_pages": [
+        1,
+        7,
+        11,
+        13,
+        15,
+        198,
+        200,
+        205,
+        213,
+        215,
+        226,
+        231,
+        242,
+        247,
+        250
+      ],
+      "examples": [
+        {
+          "page": 1,
+          "evidence": "General VO NGUYEN GIAP DIEN BIEN PHU Third Edifion (revised and enlarged) FOREIGN LANGU"
+        },
+        {
+          "page": 7,
+          "evidence": "match the account of events made by the leading actor of the drama. General Vo Nguyen Giap, Commander-in-Chief of the Vietnam People's Army, especially when t"
+        },
+        {
+          "page": 11,
+          "evidence": "PRESIDENT HO CHI MINH'S LETTER TO THE FIGHTERS ON THE DIEN BIEN PHU BATTLEFRONT Dear off"
+        }
+      ]
+    },
+    {
+      "id": "publishedBy",
+      "domain": "Document",
+      "range": "Organization",
+      "recommendation": "keep",
+      "seen_pages": [
+        1,
+        3,
+        8
+      ],
+      "examples": [
+        {
+          "page": 1,
+          "evidence": "O NGUYEN GIAP DIEN BIEN PHU Third Edifion (revised and enlarged) FOREIGN LANGUAGES PUBLISHING HOUSE HANOI ~ 1964"
+        },
+        {
+          "page": 3,
+          "evidence": "NERAL VO NGUYEN GIAP DIEN BIEN PHU (Revised and Enlarged Edition) FOREIGN LANGUAGES PUBLISHING HOUSE HANOI — 1964"
+        },
+        {
+          "page": 8,
+          "evidence": "the People's Army during this campaign are published in an appendix- FOREIGN LANGUAGES PUBLISHING HOUSE Hanoi — 1964 8"
+        }
+      ]
+    },
+    {
+      "id": "mentions",
+      "domain": "Page|Section",
+      "range": "Person|Organization|Place|Event|ConceptOrObjective",
+      "recommendation": "keep",
+      "seen_pages": [],
+      "examples": []
+    },
+    {
+      "id": "locatedIn",
+      "domain": "Place|MilitaryPosition|Region",
+      "range": "Place|Region",
+      "recommendation": "keep",
+      "seen_pages": [
+        9
+      ],
+      "examples": [
+        {
+          "page": 9,
+          "evidence": "rom the military viewpoint, the country was divided into nine zones. Zone V where Operation Atlante took place is situated in the south of Trung Bo. Herebelow are the names given by the French High Com­ mand to the p"
+        }
+      ]
+    },
+    {
+      "id": "partOf",
+      "domain": "Place|MilitaryPosition|Section|Event",
+      "range": "Place|Region|Document|Campaign|Event",
+      "recommendation": "review",
+      "seen_pages": [],
+      "examples": []
+    },
+    {
+      "id": "hasAlias",
+      "domain": "Person|Place|MilitaryPosition|Organization",
+      "range": "literal",
+      "recommendation": "review",
+      "seen_pages": [],
+      "examples": []
+    },
+    {
+      "id": "hasFrenchCodeName",
+      "domain": "MilitaryPosition",
+      "range": "literal",
+      "recommendation": "keep",
+      "seen_pages": [
+        9
+      ],
+      "examples": [
+        {
+          "page": 9,
+          "evidence": "ven by the French High Com­ mand to the positions of Dien Bien Phu : Him Lam : Beatrice ; Doc Lap ; Gabrielle; Ban Keo : Anne Marie ; Hong Cum : Isabelle ;"
+        },
+        {
+          "page": 9,
+          "evidence": "h Com­ mand to the positions of Dien Bien Phu : Him Lam : Beatrice ; Doc Lap ; Gabrielle; Ban Keo : Anne Marie ; Hong Cum : Isabelle ; Eastern hills Al, CI,"
+        },
+        {
+          "page": 9,
+          "evidence": "sitions of Dien Bien Phu : Him Lam : Beatrice ; Doc Lap ; Gabrielle; Ban Keo : Anne Marie ; Hong Cum : Isabelle ; Eastern hills Al, CI, 02; Eliane ; another E"
+        }
+      ]
+    },
+    {
+      "id": "hasDate",
+      "domain": "Document|Section|LetterOrMessage|Event",
+      "range": "Date",
+      "recommendation": "keep",
+      "seen_pages": [
+        11,
+        15,
+        20,
+        21,
+        72,
+        118,
+        121,
+        125,
+        134,
+        198,
+        200,
+        201,
+        205,
+        231,
+        242,
+        247,
+        257,
+        261
+      ],
+      "examples": [
+        {
+          "page": 11,
+          "evidence": "­ gratulate and reward you. With affection and determination to win December 12, 1953 HO CHI MINH II"
+        },
+        {
+          "page": 15,
+          "evidence": "performed brilliant deeds. With affection and determination to win May 8, 1954 HO CHI MINH * People who out of patriotism help the troops in opera"
+        },
+        {
+          "page": 20,
+          "evidence": "lution, President Ho Chi Minh, in the Declaration of Independence of September 2, 1945 stated before the whole nation and the whole world that \"Vietnam ha"
+        }
+      ]
+    },
+    {
+      "id": "sentTo",
+      "domain": "LetterOrMessage",
+      "range": "Person|Organization|MilitaryUnitOrGroup",
+      "recommendation": "review",
+      "seen_pages": [],
+      "examples": []
+    },
+    {
+      "id": "issuedBy",
+      "domain": "LetterOrMessage|Event|Operation",
+      "range": "Person|Organization",
+      "recommendation": "review",
+      "seen_pages": [],
+      "examples": []
+    },
+    {
+      "id": "participatedIn",
+      "domain": "Person|Organization|MilitaryUnitOrGroup",
+      "range": "Campaign|Operation|Event",
+      "recommendation": "review",
+      "seen_pages": [],
+      "examples": []
+    },
+    {
+      "id": "tookPlaceAt",
+      "domain": "Campaign|Operation|Event",
+      "range": "Place|Region|MilitaryPosition",
+      "recommendation": "review",
+      "seen_pages": [],
+      "examples": []
+    },
+    {
+      "id": "hasObjective",
+      "domain": "Campaign|Operation|Event|Organization",
+      "range": "ConceptOrObjective",
+      "recommendation": "keep",
+      "seen_pages": [
+        5,
+        7,
+        8,
+        15,
+        20,
+        21,
+        23,
+        25,
+        30,
+        32,
+        38,
+        39,
+        45,
+        54,
+        72,
+        73,
+        76,
+        102,
+        105,
+        114,
+        120,
+        125,
+        150,
+        155,
+        164,
+        165,
+        166,
+        169,
+        171,
+        173,
+        174,
+        175,
+        182,
+        185,
+        186,
+        194,
+        198,
+        200,
+        203,
+        205,
+        213,
+        215,
+        225,
+        226,
+        227,
+        247,
+        250,
+        251,
+        252,
+        254,
+        257,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        267,
+        268,
+        269,
+        271,
+        272,
+        274
+      ],
+      "examples": [
+        {
+          "page": 5,
+          "evidence": "situation .98 VI. Paramount significance of the great Dien Bien Phu victory and the Winter-Spring victories 137 APPENDIX 175"
+        },
+        {
+          "page": 7,
+          "evidence": "FOREWORD Ten years have elapsed since the memorable Dien Bien Phu victory and the repercussions of this battle still make themselves felt, as"
+        },
+        {
+          "page": 8,
+          "evidence": "t on all the military and political factors which contributed to the victory. In two editions which were most successful, we introduced a series"
+        }
+      ]
+    },
+    {
+      "id": "precededBy",
+      "domain": "Campaign|Operation|Event",
+      "range": "Campaign|Operation|Event",
+      "recommendation": "review",
+      "seen_pages": [],
+      "examples": []
+    },
+    {
+      "id": "contributedTo",
+      "domain": "Event|Campaign|Operation",
+      "range": "Event|ConceptOrObjective",
+      "recommendation": "review",
+      "seen_pages": [],
+      "examples": []
+    },
+    {
+      "id": "hasEvidence",
+      "domain": "any",
+      "range": "SourceEvidence",
+      "recommendation": "keep",
+      "seen_pages": [],
+      "examples": []
+    }
+  ]
+}

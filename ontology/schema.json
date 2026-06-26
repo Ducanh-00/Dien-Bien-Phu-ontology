@@ -1,0 +1,497 @@
+{
+  "name": "dien_bien_phu_ontology_schema",
+  "version": "0.1.0",
+  "status": "machine_bootstrapped_draft",
+  "scope": "First extracted pages from input/Dien Bien Phu.pdf. Review classes and properties, not full pages.",
+  "provenance_required_for_triples": [
+    "subject",
+    "predicate",
+    "object",
+    "page",
+    "evidence",
+    "extraction_method",
+    "confidence"
+  ],
+  "page_type_summary": {
+    "page_001": {
+      "type": "cover_or_publication",
+      "chars": 128
+    },
+    "page_002": {
+      "type": "bad_or_empty_extraction",
+      "chars": 2
+    },
+    "page_003": {
+      "type": "cover_or_publication",
+      "chars": 121
+    },
+    "page_004": {
+      "type": "bad_or_empty_extraction",
+      "chars": 0
+    },
+    "page_005": {
+      "type": "notice",
+      "chars": 641
+    },
+    "page_006": {
+      "type": "bad_or_empty_extraction",
+      "chars": 14
+    },
+    "page_007": {
+      "type": "foreword",
+      "chars": 1036
+    },
+    "page_008": {
+      "type": "cover_or_publication",
+      "chars": 975
+    },
+    "page_009": {
+      "type": "notice",
+      "chars": 1515
+    },
+    "page_010": {
+      "type": "bad_or_empty_extraction",
+      "chars": 2
+    },
+    "page_011": {
+      "type": "letter_or_message",
+      "chars": 946
+    },
+    "page_012": {
+      "type": "bad_or_empty_extraction",
+      "chars": 0
+    },
+    "page_013": {
+      "type": "bad_or_empty_extraction",
+      "chars": 22
+    },
+    "page_014": {
+      "type": "bad_or_empty_extraction",
+      "chars": 5
+    },
+    "page_015": {
+      "type": "letter_or_message",
+      "chars": 1063
+    },
+    "page_016": {
+      "type": "bad_or_empty_extraction",
+      "chars": 0
+    },
+    "page_017": {
+      "type": "bad_or_empty_extraction",
+      "chars": 14
+    },
+    "page_018": {
+      "type": "bad_or_empty_extraction",
+      "chars": 0
+    },
+    "page_019": {
+      "type": "chapter_text",
+      "chars": 999
+    },
+    "page_020": {
+      "type": "letter_or_message",
+      "chars": 1466
+    },
+    "page_021": {
+      "type": "letter_or_message",
+      "chars": 1610
+    },
+    "page_022": {
+      "type": "chapter_text",
+      "chars": 1467
+    },
+    "page_023": {
+      "type": "chapter_text",
+      "chars": 1557
+    },
+    "page_024": {
+      "type": "chapter_text",
+      "chars": 1552
+    },
+    "page_025": {
+      "type": "chapter_text",
+      "chars": 1495
+    },
+    "page_026": {
+      "type": "chapter_text",
+      "chars": 1594
+    },
+    "page_027": {
+      "type": "chapter_text",
+      "chars": 1612
+    },
+    "page_028": {
+      "type": "chapter_text",
+      "chars": 1222
+    },
+    "page_029": {
+      "type": "chapter_text",
+      "chars": 1533
+    },
+    "page_030": {
+      "type": "chapter_text",
+      "chars": 1650
+    }
+  },
+  "classes": [
+    {
+      "id": "Document",
+      "description": "The source book or PDF being modeled.",
+      "evidence": []
+    },
+    {
+      "id": "Page",
+      "description": "A physical PDF page with extracted text and evidence spans.",
+      "evidence": []
+    },
+    {
+      "id": "Section",
+      "description": "A titled textual section such as NOTICE, foreword, chapter, letter, or appendix.",
+      "evidence": []
+    },
+    {
+      "id": "Person",
+      "description": "A named individual.",
+      "evidence": [
+        {
+          "page": 1,
+          "pattern": "VO NGUYEN GIAP",
+          "evidence": "General VO NGUYEN GIAP DIEN BIEN PHU Third Edifion (revised and enlarged) FOREIGN LANGU"
+        },
+        {
+          "page": 3,
+          "pattern": "VO NGUYEN GIAP",
+          "evidence": "GENERAL VO NGUYEN GIAP DIEN BIEN PHU (Revised and Enlarged Edition) FOREIGN LANGUAGES PUB"
+        },
+        {
+          "page": 7,
+          "pattern": "VO NGUYEN GIAP",
+          "evidence": "he account of events made by the leading actor of the drama. General Vo Nguyen Giap, Commander-in-Chief of the Vietnam People's Army, especially when t"
+        },
+        {
+          "page": 11,
+          "pattern": "HO CHI MINH",
+          "evidence": "PRESIDENT HO CHI MINH'S LETTER TO THE FIGHTERS ON THE DIEN BIEN PHU BATTLEFRONT Dear off"
+        },
+        {
+          "page": 13,
+          "pattern": "HO CHI MINH",
+          "evidence": "PRESIDENT HO CHI MINH"
+        }
+      ]
+    },
+    {
+      "id": "Organization",
+      "description": "A government, army, command, publisher, committee, or institution.",
+      "evidence": [
+        {
+          "page": 1,
+          "pattern": "FOREIGN LANGUAGES PUBLISHING HOUSE",
+          "evidence": "O NGUYEN GIAP DIEN BIEN PHU Third Edifion (revised and enlarged) FOREIGN LANGUAGES PUBLISHING HOUSE HANOI ~ 1964"
+        },
+        {
+          "page": 3,
+          "pattern": "FOREIGN LANGUAGES PUBLISHING HOUSE",
+          "evidence": "NERAL VO NGUYEN GIAP DIEN BIEN PHU (Revised and Enlarged Edition) FOREIGN LANGUAGES PUBLISHING HOUSE HANOI — 1964"
+        },
+        {
+          "page": 7,
+          "pattern": "People's Army",
+          "evidence": "ate discussions still going on about it. How is it that the Vietnam People's Army born of an essentially peasant people at the outset equipped with pr"
+        },
+        {
+          "page": 8,
+          "pattern": "FOREIGN LANGUAGES PUBLISHING HOUSE",
+          "evidence": "the People's Army during this campaign are published in an appendix- FOREIGN LANGUAGES PUBLISHING HOUSE Hanoi — 1964 8"
+        },
+        {
+          "page": 11,
+          "pattern": "Government",
+          "evidence": "esolute to abide by the policy, Resolute to win more successes. The Government and I are waiting for your successes to con­ gratulate and reward you"
+        }
+      ]
+    },
+    {
+      "id": "Place",
+      "description": "A geographic place.",
+      "evidence": [
+        {
+          "page": 1,
+          "pattern": "Hanoi",
+          "evidence": "d Edifion (revised and enlarged) FOREIGN LANGUAGES PUBLISHING HOUSE HANOI ~ 1964"
+        },
+        {
+          "page": 3,
+          "pattern": "Dien Bien Phu",
+          "evidence": "GENERAL VO NGUYEN GIAP DIEN BIEN PHU (Revised and Enlarged Edition) FOREIGN LANGUAGES PUBLISHING HOUSE"
+        },
+        {
+          "page": 5,
+          "pattern": "Dien Bien Phu",
+          "evidence": "CONTENT Foreword 7 Notice 9 President Ho Chi Mink's letters 11 DIEN BIEN PHU I. The military situation in Summer 1953 17 II. The enemy's new sch"
+        },
+        {
+          "page": 7,
+          "pattern": "Vietnam",
+          "evidence": "passionate discussions still going on about it. How is it that the Vietnam People's Army born of an essentially peasant people at the outset eq"
+        },
+        {
+          "page": 8,
+          "pattern": "Dien Bien Phu",
+          "evidence": "al Vo Nguyen Giap on the occasion of the fourth anniver­ sary of the Dien Bien Phu victory. However the reader would like to have fuller information: t"
+        }
+      ]
+    },
+    {
+      "id": "Region",
+      "description": "A broader geographic area that can contain places.",
+      "evidence": [
+        {
+          "page": 9,
+          "pattern": "Bac Bo",
+          "evidence": "operations : Vietnam's territory includes three parts : the North or Bac Bo (formerly Tonking), the Centre or Trung Bo (formerly Annam) and the"
+        },
+        {
+          "page": 21,
+          "pattern": "Bac Bo",
+          "evidence": "their plan of peacemeal aggression, occupying a number of regions in Bac Bo and Trung Bo. The chances of preserving peace became more and more"
+        },
+        {
+          "page": 23,
+          "pattern": "Bac Bo",
+          "evidence": "ituation. Revers' policy was to increase the number of troops on the Bac Bo front, expand the occupied areas in the delta and the midlands to st"
+        },
+        {
+          "page": 24,
+          "pattern": "Bac Bo",
+          "evidence": "and broadened their zone of occupation in the delta and midlands of Bac Bo. As for us, we advocated the launching of guerilla warfare on a lar"
+        },
+        {
+          "page": 25,
+          "pattern": "Bac Bo",
+          "evidence": "tens of thousands of enemy's effectives and liberating vast areas in Bac Bo. Many provinces of strategic importance such as Cao Bang, Lang Son,"
+        }
+      ]
+    },
+    {
+      "id": "MilitaryPosition",
+      "description": "A named military position, hill, strongpoint, sector, or airfield.",
+      "evidence": [
+        {
+          "page": 9,
+          "pattern": "Him Lam",
+          "evidence": "ven by the French High Com­ mand to the positions of Dien Bien Phu : Him Lam : Beatrice ; Doc Lap ; Gabrielle; Ban Keo : Anne Marie ; Hong Cum :"
+        }
+      ]
+    },
+    {
+      "id": "Campaign",
+      "description": "A military campaign.",
+      "evidence": [
+        {
+          "page": 5,
+          "pattern": "Dien Bien Phu campaign",
+          "evidence": "campaign. Our major attacks on the co-ordinated fronts prior to the Dien Bien Phu campaign 49 IV. The historic Dien Bien Phu campaign. The situation of the en"
+        },
+        {
+          "page": 20,
+          "pattern": "Winter 1953 campaign",
+          "evidence": "ituation prior to Navarre's military plan, that is also prior to our Winter 1953 campaign — Spring 1954 campaign and to our preparations for the great Dien B"
+        }
+      ]
+    },
+    {
+      "id": "Operation",
+      "description": "A named military operation or plan.",
+      "evidence": [
+        {
+          "page": 9,
+          "pattern": "Operation Atlante",
+          "evidence": "ary viewpoint, the country was divided into nine zones. Zone V where Operation Atlante took place is situated in the south of Trung Bo. Herebelow are the"
+        },
+        {
+          "page": 20,
+          "pattern": "Navarre's military plan",
+          "evidence": "e enemy's situation and ours, and of the military situation prior to Navarre's military plan, that is also prior to our Winter 1953 campaign — Spring 1954 campa"
+        }
+      ]
+    },
+    {
+      "id": "Event",
+      "description": "A dated or historically meaningful action or occurrence.",
+      "evidence": []
+    },
+    {
+      "id": "LetterOrMessage",
+      "description": "A letter, message, order of the day, or announcement.",
+      "evidence": [
+        {
+          "page": 15,
+          "pattern": "CONGRATULATORY LETTER",
+          "evidence": "PRESIDENT HO CHI MINH'S CONGRATULATORY LETTER TO OFFICERS, SOLDIERS, DAN CONG*, SHOCK YOUTH ON THE DIEN BIEN PHU"
+        }
+      ]
+    },
+    {
+      "id": "MilitaryUnitOrGroup",
+      "description": "A military or support group, including officers, soldiers, dan cong, and youth.",
+      "evidence": []
+    },
+    {
+      "id": "Date",
+      "description": "A calendar date or time expression.",
+      "evidence": [
+        {
+          "page": 1,
+          "pattern": "\\d{4}",
+          "evidence": "n (revised and enlarged) FOREIGN LANGUAGES PUBLISHING HOUSE HANOI ~ 1964"
+        },
+        {
+          "page": 3,
+          "pattern": "\\d{4}",
+          "evidence": "ed and Enlarged Edition) FOREIGN LANGUAGES PUBLISHING HOUSE HANOI — 1964"
+        },
+        {
+          "page": 5,
+          "pattern": "\\d{4}",
+          "evidence": "Mink's letters 11 DIEN BIEN PHU I. The military situation in Summer 1953 17 II. The enemy's new scheme: the Navarre military plan 34 III. Ou"
+        },
+        {
+          "page": 8,
+          "pattern": "\\d{4}",
+          "evidence": "published in an appendix- FOREIGN LANGUAGES PUBLISHING HOUSE Hanoi — 1964 8"
+        },
+        {
+          "page": 11,
+          "pattern": "(?:January|February|March|April|May|June|July|August|September|October|November|December) \\d{1,2}, \\d{4}",
+          "evidence": "­ gratulate and reward you. With affection and determination to win December 12, 1953 HO CHI MINH II"
+        }
+      ]
+    },
+    {
+      "id": "ConceptOrObjective",
+      "description": "A political, military, or strategic goal such as independence or peace.",
+      "evidence": [
+        {
+          "page": 15,
+          "pattern": "independence",
+          "evidence": "ctive into underestimating the enemy. We are determined to fight for independence, national unity, democracy and peace. A struggle, whether military o"
+        },
+        {
+          "page": 20,
+          "pattern": "independence",
+          "evidence": "bending fighting spirit against foreign aggression and for national independence. Immediately after the triumph of the August Revolution, President H"
+        },
+        {
+          "page": 21,
+          "pattern": "peace",
+          "evidence": "ai- shek's men from our country, by adopting the policy . of \"making peace in order to advance\", and by work­ ing against time to consolidate th"
+        },
+        {
+          "page": 30,
+          "pattern": "democracy",
+          "evidence": "and people, international unity to disinte­ grate the enemy, internal democracy combined with strict discipline, determination and courage in fight­"
+        }
+      ]
+    }
+  ],
+  "properties": [
+    {
+      "id": "documentHasPage",
+      "domain": "Document",
+      "range": "Page"
+    },
+    {
+      "id": "pageBelongsToSection",
+      "domain": "Page",
+      "range": "Section"
+    },
+    {
+      "id": "sectionHasTitle",
+      "domain": "Section",
+      "range": "literal"
+    },
+    {
+      "id": "authoredBy",
+      "domain": "Document|Section|LetterOrMessage",
+      "range": "Person|Organization"
+    },
+    {
+      "id": "publishedBy",
+      "domain": "Document",
+      "range": "Organization"
+    },
+    {
+      "id": "mentions",
+      "domain": "Page|Section",
+      "range": "Person|Organization|Place|Event|ConceptOrObjective"
+    },
+    {
+      "id": "locatedIn",
+      "domain": "Place|MilitaryPosition|Region",
+      "range": "Place|Region"
+    },
+    {
+      "id": "partOf",
+      "domain": "Place|MilitaryPosition|Section|Event",
+      "range": "Place|Region|Document|Campaign|Event"
+    },
+    {
+      "id": "hasAlias",
+      "domain": "Person|Place|MilitaryPosition|Organization",
+      "range": "literal"
+    },
+    {
+      "id": "hasFrenchCodeName",
+      "domain": "MilitaryPosition",
+      "range": "literal"
+    },
+    {
+      "id": "hasDate",
+      "domain": "Document|Section|LetterOrMessage|Event",
+      "range": "Date"
+    },
+    {
+      "id": "sentTo",
+      "domain": "LetterOrMessage",
+      "range": "Person|Organization|MilitaryUnitOrGroup"
+    },
+    {
+      "id": "issuedBy",
+      "domain": "LetterOrMessage|Event|Operation",
+      "range": "Person|Organization"
+    },
+    {
+      "id": "participatedIn",
+      "domain": "Person|Organization|MilitaryUnitOrGroup",
+      "range": "Campaign|Operation|Event"
+    },
+    {
+      "id": "tookPlaceAt",
+      "domain": "Campaign|Operation|Event",
+      "range": "Place|Region|MilitaryPosition"
+    },
+    {
+      "id": "hasObjective",
+      "domain": "Campaign|Operation|Event|Organization",
+      "range": "ConceptOrObjective"
+    },
+    {
+      "id": "precededBy",
+      "domain": "Campaign|Operation|Event",
+      "range": "Campaign|Operation|Event"
+    },
+    {
+      "id": "contributedTo",
+      "domain": "Event|Campaign|Operation",
+      "range": "Event|ConceptOrObjective"
+    }
+  ],
+  "schema_review_checklist": [
+    "Delete classes with no useful evidence for your assignment scope.",
+    "Rename classes/properties to the vocabulary required by your course.",
+    "Do not add a property unless it will be reused across multiple triples.",
+    "Reject extracted triples that have no page number and evidence span."
+  ]
+}
